@@ -100,7 +100,7 @@ Analysis
 
 Dashboard screenshot
 
-<img width="1692" height="757" alt="DASHBOARD" src="https://github.com/user-attachments/assets/ef237e3a-e1d1-4ea0-9ab5-af44307367c6" />
+<img width="1697" height="755" alt="Screenshot 2026-12-29 073837" src="https://github.com/user-attachments/assets/1e749848-28db-4df2-a10e-1b4cddcb6f9b" />
 
 
 10. Conclusion
