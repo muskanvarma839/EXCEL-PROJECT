@@ -6,7 +6,7 @@ Swiggy Food Delivery – Business Performance & Customer Behaviour Dashboard
 
 This project analyses a simulated food delivery dataset using Microsoft Excel. The objective is to understand order performance, revenue generation, restaurant performance and customer behaviour through data cleaning, analysis and an interactive dashboard.
 
- This is a synthetic dataset created for learning and portfolio purposes. It does not represent actual Swiggy business data.
+ This is a synthetic dataset . It does not represent actual Swiggy business data.
 
 2. Business Problem
 
